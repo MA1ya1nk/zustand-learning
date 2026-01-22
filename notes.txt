@@ -1,0 +1,6 @@
+why zustand ?
+coz it is very easy(simple state management)
+water bottle hold 1L(first state) someone drank water now 500ml water (second state)
+basically we define the data at a source from where any component can access its current state or values
+redux, redux toolkit and contextAPI all are same as zustand like state management solution
+zustand follows flux principle
