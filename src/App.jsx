@@ -1,14 +1,19 @@
 import CourseForm from './components/CourseForm.jsx'
+import CourseList from './components/CourseList.jsx'
 import './index.css'
 
 function App() {
   
   return (
     <>
-      <div className='flex flex-col items-center'>
-        <h1 className='pt-5'>My Course List</h1>
-        <CourseForm />
-      </div>
+      <div className="main-container">
+      <h1 style={{
+        fontSize: "2.5rem",
+        marginBottom: "2rem"
+      }}> My Course list</h1>
+      <CourseForm/>
+      <CourseList/>
+    </div>
     </>
   )
 }

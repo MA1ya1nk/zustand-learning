@@ -16,17 +16,19 @@ const CourseForm = () => {
     }
 
   return (
-    <div >
+    <div className="form-container">
         <input 
         value={courseTitle}
         onChange={(e) => {
             setCourseTitle(e.target.value)
         }}
+        className="form-input"
          />
         <button 
         onClick={() => {
             handleCourseSubmit();
         }}
+        className="form-submit-btn"
        >
             Add Course
         </button>
